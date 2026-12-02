@@ -465,4 +465,4 @@ Kast is built and maintained by **Oday Bakkour** — a full-stack engineer and o
 
 ## License
 
-[MIT](./LICENSE) © 2026 Oday Bakkour
+[MIT](./LICENSE) © 2026 [Oday Bakkour](https://oday-bakkour.com) · [Project page](https://oday-bakkour.com/projects/kast-cms)
